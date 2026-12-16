@@ -566,7 +566,7 @@ class Shortcodes
                 $result = $post->post_content;
                 break;
 
-            case 'edit_link':
+			case 'edit_link':
                 $admin_path = 'post.php?post=' . $post->ID . '&action=edit';
                 $result     = htmlspecialchars_decode(admin_url($admin_path));
                 break;

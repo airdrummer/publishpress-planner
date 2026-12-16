@@ -516,6 +516,6 @@
             "install-path": "../sabre/vobject"
         }
     ],
-    "dev": true,
+    "dev": false,
     "dev-package-names": []
 }
